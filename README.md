@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TravelVias
 
-## Getting Started
+Marketing and lead-generation website for TravelVias, an independent satellite radio assistance service. Built with Next.js (App Router), TypeScript, Tailwind CSS, Framer Motion and Lucide icons.
 
-First, run the development server:
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build && npm start
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Before launch
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Copy `.env.example` to `.env.local` (or set the same variables on your host).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Email.** Confirm that `support@travelvias.com` exists, or change it.
+- **Enquiry delivery.** Set `ENQUIRY_WEBHOOK_URL`. Each enquiry is POSTed there as JSON. Without it, development shows the success message and logs a warning; production shows an error asking visitors to call.
+- **Legal pages.** Have the Privacy Policy, Terms and Disclaimer reviewed. They do not name a registered company or governing law.
 
-## Learn More
+`NEXT_PUBLIC_` values are read at build time, so rebuild after changing them.
 
-To learn more about Next.js, take a look at the following resources:
+## Where things are
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `src/lib/site.ts`: name, phone, email, address, independence notice
+- `src/lib/services.ts`: the five radio services and their detail pages
+- `src/lib/guides.ts`: self-help guides on the support page
+- `src/lib/content.ts`: homepage and support FAQs, and customer testimonials (real ones only)
+- `src/lib/enquiry.ts`: form validation shared by browser and server
+- `src/app/contact/actions.ts`: enquiry delivery
+- `src/components`: shared UI
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Photos in `public/images` are from Unsplash.
