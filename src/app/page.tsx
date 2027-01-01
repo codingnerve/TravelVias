@@ -89,7 +89,7 @@ export default function HomePage() {
             </div>
             <p className="mt-6 max-w-[46ch] text-sm text-white/80">
               Independent service. Not affiliated with SiriusXM or any vehicle
-              maker.
+              maker. Activation and billing are handled by your radio provider.
             </p>
           </div>
           <RadioCheck />

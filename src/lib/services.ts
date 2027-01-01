@@ -34,13 +34,13 @@ export const services: Service[] = [
     title: "Radio Activation Assistance",
     label: "Radio activation",
     summary:
-      "New car, used car or a radio that has been quiet for years. Get walked through switching it on, step by step.",
+      "New car, used car or a radio that has been quiet for years. Get help preparing for activation by your radio provider.",
     icon: Power,
     image: "/images/radio-orange.jpg",
     imageAlt: "Close-up of a car radio with a glowing orange display",
-    heroTitle: "Get your satellite radio switched on",
+    heroTitle: "Get ready to activate your satellite radio",
     heroText:
-      "A satellite receiver stays quiet until it is linked to an active subscription. We help you find what you need and explain each step.",
+      "Only your radio provider can activate a subscription. We are independent, and we help you find what you need and explain each step.",
     detailTitle: "Activation starts with one number",
     details: [
       "Every satellite receiver has its own Radio ID. The provider uses it to send the right channels to the right vehicle, so finding it is the first job. We help you locate it on your screen, in the settings menu or on the receiver itself.",
@@ -233,7 +233,7 @@ export const services: Service[] = [
       "Driver reaching past the steering wheel towards a car radio screen",
     heroTitle: "Understand your radio subscription",
     heroText:
-      "What happens when a trial ends? Which plan do you really need? Get straight answers before you make a decision.",
+      "What happens when a trial ends? Which plan do you really need? We explain your options. Your radio provider handles the account, billing and any changes.",
     detailTitle: "Know what you are paying for",
     details: [
       "Radio subscriptions can include promotional prices, automatic renewals and separate fees. None of that is a problem when you know about it in advance.",

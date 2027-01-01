@@ -60,6 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             "@context": "https://schema.org",
             "@type": "Organization",
             name: site.name,
+            legalName: site.legalName || undefined,
             url: site.url,
             logo: `${site.url}/icon.svg`,
             description: site.description,

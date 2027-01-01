@@ -70,6 +70,12 @@ export default function ContactPage({ searchParams }: PageProps<"/contact">) {
                 )}
                 <ContactRow icon={<MapPin />} label="Address">
                   <address className="not-italic">
+                    {site.legalName && (
+                      <>
+                        {site.legalName}
+                        <br />
+                      </>
+                    )}
                     {site.address.street}
                     <br />
                     {site.address.city}, {site.address.state} {site.address.zip}

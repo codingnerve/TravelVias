@@ -5,7 +5,7 @@ import { ContactCta } from "@/components/contact-cta";
 import { Reveal } from "@/components/reveal";
 import { PageHero } from "@/components/page-hero";
 import { pageMetadata } from "@/lib/metadata";
-import { independenceNotice } from "@/lib/site";
+import { independenceNotice, legalNotice } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata(
   "About Us",
@@ -135,7 +135,7 @@ export default function AboutPage() {
               Independent, and clear about it
             </h2>
             <p className="mt-4 max-w-[70ch] text-lg leading-relaxed text-slate">
-              {independenceNotice} Company names may come up when we discuss
+              {legalNotice} {independenceNotice} Company names may come up when we discuss
               your radio, but only to describe the service you are asking about.
             </p>
             <ButtonLink href="/disclaimer" variant="outline" className="mt-7">

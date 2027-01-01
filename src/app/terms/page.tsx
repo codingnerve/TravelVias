@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalPage } from "@/components/legal-page";
 import { pageMetadata } from "@/lib/metadata";
-import { site } from "@/lib/site";
+import { legalNotice, site } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata(
   "Terms & Conditions",
@@ -15,14 +15,14 @@ export default function TermsPage() {
     <LegalPage
       title="Terms & Conditions"
       intro="The terms that apply when you use this website or ask us for assistance."
-      updated="December 28, 2026"
+      updated="January 1, 2027"
       sections={[
         {
           id: "our-service",
           title: "Our service",
           body: (
             <p>
-              TravelVias provides independent satellite radio assistance by
+              {legalNotice} TravelVias provides independent satellite radio assistance by
               phone and in response to written requests. This website is for
               information and contact only. You cannot buy a subscription or
               make a payment on it.
@@ -30,7 +30,7 @@ export default function TermsPage() {
           ),
         },
         {
-          id: "travel-providers",
+          id: "radio-providers",
           title: "Radio providers and other companies",
           body: (
             <p>
@@ -46,8 +46,8 @@ export default function TermsPage() {
           title: "Fees",
           body: (
             <p>
-              Sending a request through this website is free. If a service fee
-              applies to further assistance, we will tell you the amount and ask
+              Sending a request through this website is free. {site.serviceFee} If a
+              service fee applies to further assistance, we will tell you the amount and ask
               for your agreement before any work begins. Your phone company may
               charge for calls.
             </p>

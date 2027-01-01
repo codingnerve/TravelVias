@@ -1,3 +1,5 @@
+import { site } from "./site";
+
 export type Faq = { question: string; answer: string };
 
 export const generalFaqs: Faq[] = [
@@ -18,8 +20,7 @@ export const generalFaqs: Faq[] = [
   },
   {
     question: "Will there be a charge for your help?",
-    answer:
-      "Ask us at the start of the call. If a service fee applies to your request, it should be explained and agreed with you before any work begins. Subscription prices are set by the radio provider and are always separate.",
+    answer: `${site.serviceFee || "A service fee may apply to your request."} We tell you the amount and ask for your agreement before any work begins. Subscription prices are set by the radio provider and are always separate. You can also contact your provider directly, often at no extra cost.`,
   },
   {
     question: "Can you guarantee my radio will work again?",
